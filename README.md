@@ -50,3 +50,11 @@ Drobnenchi Artiom, grupa PT-215.
 
 tatului
 
+\## Îmbunătățiri viitoare
+
+\- Adăugarea unor noi unități de măsură.
+
+\- Îmbunătățirea interfeței aplicației.
+
+\- Validarea valorilor introduse de utilizator.
+
