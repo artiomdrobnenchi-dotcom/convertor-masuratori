@@ -2,31 +2,51 @@
 
 
 
-Aplicația Convertor măsurători permite transformarea valorilor dintr-o unitate de măsură în alta.
+\## Scopul proiectului
+
+Aplicația Convertor măsurători are scopul de a transforma diferite unități de măsură într-un mod simplu și rapid.
 
 
 
-Categorii disponibile:
+\## Autor
 
-\- Lungime
-
-\- Greutate
-
-\- Volum
-
-\- Temperatură
+Drobnenchi Artiom, grupa PT-215.
 
 
 
-Funcții principale:
+\## Structura proiectului
 
-\- Alegerea categoriei de măsură
+\- documentatie/ – documentația proiectului
 
-\- Introducerea valorii
+\- prototip/ – prototipul aplicației
 
-\- Selectarea unităților
+\- diagrame/ – diagramele UML
 
-\- Calcularea conversiei
+\- README.md – descrierea proiectului
 
-\- Afișarea rezultatului
+
+
+\## Funcționalități
+
+\- Conversia unităților de lungime.
+
+\- Conversia unităților de masă.
+
+\- Conversia unităților de volum.
+
+\- Introducerea valorii pentru conversie.
+
+\- Afișarea rezultatului conversiei.
+
+
+
+\## Tehnologii utilizate
+
+\- Git
+
+\- GitHub
+
+\- Figma (dacă a fost utilizat)
+
+tatului
 
